@@ -1,7 +1,6 @@
 ﻿
 # GalaxyRay
 
-[![CI](https://github.com/promisetechhub1788-cyber/GalaxyRay/actions/workflows/ci.yml/badge.svg)]
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/rust-1.94%2B-orange.svg)](https://www.rust-lang.org)
 
