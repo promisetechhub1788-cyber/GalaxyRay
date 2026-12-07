@@ -144,7 +144,7 @@ tests/             Integration tests (API, concurrency, rate limits, webhooks, t
 ### Install and Run
 
 ```bash
-git clone https://github.com/GalaxyRayLabs/GalaxyRay.git
+git clone https://github.com/promisetechhub1788-cyber/GalaxyRay.git
 cd GalaxyRay
 
 cp .env.example .env
@@ -1864,7 +1864,7 @@ Integration tests run against an in-memory SQLite database and a [wiremock](http
 
 ## Contributing
 
-Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) for setup, coding standards, and the PR process; participation is governed by our [Code of Conduct](CODE_OF_CONDUCT.md). Scoped, ready-to-pick-up issues are tracked in the [issue list](https://github.com/GalaxyRayLabs/GalaxyRay/issues).
+Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) for setup, coding standards, and the PR process; participation is governed by our [Code of Conduct](CODE_OF_CONDUCT.md). Scoped, ready-to-pick-up issues are tracked in the [issue list](https://github.com/promisetechhub1788-cyber/GalaxyRay/issues).
 
 1. Fork the repository
 2. Branch: `git checkout -b feat/your-feature`
