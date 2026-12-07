@@ -1781,7 +1781,7 @@ unchanged on any VPS, home server, or Raspberry Pi.
 
 ```bash
 # On the VM — installs Docker, opens the host firewall, adds a systemd unit
-curl -fsSL https://raw.githubusercontent.com/GalaxyRayLabs/GalaxyRay/main/deploy/setup-oracle.sh | bash
+curl -fsSL https://raw.githubusercontent.com/promisetechhub1788-cyber/GalaxyRay/main/deploy/setup-oracle.sh | bash
 
 cd ~/GalaxyRay
 cp deploy/GalaxyRay.env.example deploy/GalaxyRay.env
